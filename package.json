@@ -5,8 +5,8 @@
   "main": "index.js",
   "scripts": {
     "getTest": "npx playwright test tests/getCall.spec.js",
+    "postTest": "npx playwright test tests/postCall.spec.js",
     "showReport": "npx playwright show-report"
-  
   },
   "keywords": [],
   "author": "",
